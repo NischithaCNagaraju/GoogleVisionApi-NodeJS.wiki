@@ -24,7 +24,7 @@ To enable the Cloud Vision API for the credentials just created we follow the fo
 1. From the left navigation, click API Manager > Overview, search for the "Cloud Vision API". <br>
 2. Click on Cloud Vision API. <br>
 3. Click Enable API. <br>
-![credentials](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
 ### STEP 3 - Updating the configuration variables in config.js file of the project <br>
 
 # Description of Code & GitHub Repository: 
@@ -53,5 +53,16 @@ Google Cloud Platform (GCP) offers an APIs that provides access to pre-trained m
    detection.
 
 
+
+# Demonstration of working Application:
+
+1. Here, we select the file to upload.
+![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+2. Here, the photo we posted, will be displayed.
+![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+3. Labels will be displayed according to the image.
+![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+4. Dashboard
+![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
 
 
