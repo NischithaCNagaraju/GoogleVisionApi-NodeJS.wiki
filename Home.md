@@ -2,6 +2,7 @@ Welcome to the GoogleVisionApi-NodeJS wiki!
 # Introduction :
 ## Purpose -
 To create a web application using Node.js and Google Vision API that uploads an image from a browser client and invokes a server side program that receives the image data and sends it to the Google Cloud Vision Labeling service and takes the resulting label annotations and returns an HTML response to the browser client. 
+
 Application name - Image Label Detector
 
 # URL :  https://samplevision-275523.uc.r.appspot.com/
