@@ -1,19 +1,19 @@
 Welcome to the GoogleVisionApi-NodeJS wiki!
-#Introduction :
-##Purpose -
+# Introduction :
+## Purpose -
 To create a web application using Node.js and Google Vision API that uploads an image from a browser client and invokes a server side program that receives the image data and sends it to the Google Cloud Vision Labeling service and takes the resulting label annotations and returns an HTML response to the browser client. 
 Application name - Image Label Detector
 
-###URL - 
+### URL - 
 
 
 
 
 
-##Set up Cloud Vision API - 
+## Set up Cloud Vision API - 
 (explain the needed steps with screenshot https://codelabs.developers.google.com/codelabs/cloud-vision-nodejs/#7)
 	To use the vision API in our GAE project, we first need to set up the project accordingly. Here is a step wise process of setting up the cloud vision api for the project :
-###STEP 1 - Create Credentials
+### STEP 1 - Create Credentials
 Following are the steps to create credentials :
 1 - Visit Google Cloud Developers Console
 2 - Navigate to the project created
@@ -22,13 +22,13 @@ Following are the steps to create credentials :
 5 - Choose the Browser key, enter a name for this key and click Create.
 6 - Copy the key from the dialog box and keep it secure.
 
-###STEP 2 - Enabling the Cloud Vision API
+### STEP 2 - Enabling the Cloud Vision API
 To enable the Cloud Vision API for the credentials just created we follow the following steps :
 	1 - From the left navigation, click API Manager > Overview, search for the "Cloud Vision API".
 2 - Click on Cloud Vision API.
 3 - Click Enable API.
 
-###STEP 3 - Updating the configuration variables 
+### STEP 3 - Updating the configuration variables 
 
 # Description of Code & GitHub Repository: 
 
