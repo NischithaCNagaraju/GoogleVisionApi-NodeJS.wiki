@@ -57,12 +57,12 @@ Google Cloud Platform (GCP) offers an APIs that provides access to pre-trained m
 # Demonstration of working Application:
 
 1. Here, we select the file to upload.
-![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+![Uploadpage](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/Uploadpage.PNG)
 2. Here, the photo we posted, will be displayed.
-![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+![output1](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/output1.PNG)
 3. Labels will be displayed according to the image.
-![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+![output2](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/output2.PNG)
 4. Dashboard
-![enableapi](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
+![dashboard](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/dashboard.PNG)
 
 
