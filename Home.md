@@ -14,6 +14,7 @@ Following are the steps to create credentials : <br>
 1. Visit Google Cloud Developers Console <br>
 2. Navigate to the project created <br>
 3. From the left navigation, click API Manager > Credentials. <br>
+![credentials](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/credentials.PNG)
 4. Click Create credentials > API key. <br>
 5. Choose the Browser key, enter a name for this key and click Create. <br>
 6. Copy the key from the dialog box and keep it secure. <br>
@@ -23,7 +24,7 @@ To enable the Cloud Vision API for the credentials just created we follow the fo
 1. From the left navigation, click API Manager > Overview, search for the "Cloud Vision API". <br>
 2. Click on Cloud Vision API. <br>
 3. Click Enable API. <br>
-
+![credentials](https://github.com/NischithaCNagaraju/GoogleVisionApi-NodeJS/blob/master/enableapi.PNG)
 ### STEP 3 - Updating the configuration variables in config.js file of the project <br>
 
 # Description of Code & GitHub Repository: 
